@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Banco de dados local manualmente")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+df9f51ef34e00ebf7b00bc14e4a6580c9b9fa53e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Banco de dados local manualmente")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Banco de dados local manualmente")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
