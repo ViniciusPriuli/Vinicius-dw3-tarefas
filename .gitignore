@@ -1,0 +1,14 @@
+# Ignorar pastas de build e cache
+node_modules/
+dist/
+build/
+
+# Ignorar arquivos do Visual Studio / VS Code
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.mdf
+*.ldf   

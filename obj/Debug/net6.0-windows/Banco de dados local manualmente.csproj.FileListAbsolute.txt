@@ -1,0 +1,24 @@
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\bin\Debug\net6.0-windows\Banco de dados local manualmente.exe
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\bin\Debug\net6.0-windows\Banco de dados local manualmente.deps.json
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\bin\Debug\net6.0-windows\Banco de dados local manualmente.runtimeconfig.json
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\bin\Debug\net6.0-windows\Banco de dados local manualmente.dll
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\bin\Debug\net6.0-windows\Banco de dados local manualmente.pdb
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\bin\Debug\net6.0-windows\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\obj\Debug\net6.0-windows\Banco de dados local manualmente.csproj.AssemblyReference.cache
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\obj\Debug\net6.0-windows\Banco_de_dados_local_manualmente.Form1.resources
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\obj\Debug\net6.0-windows\Banco de dados local manualmente.csproj.GenerateResource.cache
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\obj\Debug\net6.0-windows\Banco de dados local manualmente.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\obj\Debug\net6.0-windows\Banco de dados local manualmente.AssemblyInfoInputs.cache
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\obj\Debug\net6.0-windows\Banco de dados local manualmente.AssemblyInfo.cs
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\obj\Debug\net6.0-windows\Banco de dados local manualmente.csproj.CoreCompileInputs.cache
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\obj\Debug\net6.0-windows\Banco de.D0867847.Up2Date
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\obj\Debug\net6.0-windows\Banco de dados local manualmente.dll
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\obj\Debug\net6.0-windows\refint\Banco de dados local manualmente.dll
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\obj\Debug\net6.0-windows\Banco de dados local manualmente.pdb
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\obj\Debug\net6.0-windows\Banco de dados local manualmente.genruntimeconfig.cache
+C:\Users\victo\Downloads\TesteBanco-de-dados-Local-main\Banco-de-dados-Local-main\obj\Debug\net6.0-windows\ref\Banco de dados local manualmente.dll

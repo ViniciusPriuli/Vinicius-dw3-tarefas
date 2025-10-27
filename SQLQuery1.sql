@@ -1,0 +1,1 @@
+﻿SELECT * FROM Usuario where Usuario.nome_usuario like 'Pedro%'
